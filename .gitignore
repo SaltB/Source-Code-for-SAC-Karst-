@@ -1,0 +1,7 @@
+# Include the other reproduction inputs even inside the parent workspace.
+!/data/
+
+# Local spring discharge observations and outputs containing them.
+/data/Q.csv
+/verification/monthly_discharge.csv
+/results/

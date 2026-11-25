@@ -1,0 +1,25 @@
+{
+  "episode": 837,
+  "snapshot_reason": "best",
+  "selection_metric": "validation_nse",
+  "evaluation_mode": "particle_filter",
+  "discharge_target_mode": "observed",
+  "discharge_target_column": "Q_obs_m3s",
+  "actual_discharge_column": "Q_obs_m3s",
+  "validation_score": 0.5286661974010025,
+  "validation_rmse": 0.7754036528501601,
+  "validation_kge": 0.600062070351709,
+  "validation_nse": 0.5286661974010025,
+  "reference_best_validation_score": 0.5286661974010025,
+  "validation_kge_tolerance": 0.05,
+  "best_snapshot_score_tolerance": 0.01,
+  "tables_kept": true,
+  "figures_kept": true,
+  "models_kept": true,
+  "particle_filter": {
+    "n_particles": 256,
+    "observation_error_scale_m3s": 0.2,
+    "resample_ess_ratio": 0.5,
+    "seed": 42
+  }
+}

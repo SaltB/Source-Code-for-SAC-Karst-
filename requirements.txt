@@ -1,0 +1,7 @@
+# Reference package versions. Python 3.12 supports the published NumPy 1.26.4 binaries.
+--extra-index-url https://download.pytorch.org/whl/cu128
+numpy==1.26.4
+torch==2.7.1+cu128
+pandas==2.2.3
+scipy==1.16.1
+statsmodels==0.14.5
